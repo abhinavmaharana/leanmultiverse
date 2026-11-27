@@ -77,22 +77,7 @@ function Book1on1Button({
   className?: string
   size?: 'default' | 'large' | 'small'
 }) {
-  const sizeClasses = {
-    small: 'px-6 py-2.5 text-sm',
-    default: 'px-8 py-3.5 text-base',
-    large: 'px-12 py-4 text-lg',
-  }
-  return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={`inline-flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-500 text-gray-900 font-black rounded-full transition-all active:scale-95 shadow-md ${sizeClasses[size]} ${className}`}
-    >
-      <PhoneCall className="w-4 h-4" />
-      Book 1:1
-    </a>
-  )
+  return null
 }
 
 /* ─── Sticky CTA ──────────────────────────────────────────────────────────── */

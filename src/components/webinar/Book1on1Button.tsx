@@ -15,17 +15,5 @@ const VARIANTS = {
 } as const
 
 export default function Book1on1Button({ variant }: { variant: keyof typeof VARIANTS }) {
-    return (
-        <a
-            href={BOOK_1ON1_LINK}
-            target="_blank"
-            rel="noopener noreferrer"
-            // Inline colour: the antd reset's `a { color }` is unlayered and would beat Tailwind's text colour.
-            style={{ color: '#111827' }}
-            className={`inline-flex items-center justify-center gap-2 border-2 border-amber-400 bg-white hover:bg-amber-50 font-black leading-[1.15] whitespace-nowrap transition-all duration-200 active:scale-95 ${VARIANTS[variant]}`}
-        >
-            <PhoneCall className="w-4 h-4 flex-shrink-0" />
-            Book 1:1
-        </a>
-    )
+    return null
 }

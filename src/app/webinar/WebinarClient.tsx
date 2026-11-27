@@ -75,7 +75,7 @@ function Hero() {
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-4">
           <JoinNowButton size="large" />
-          <Book1on1Button size="large" />
+          {/* Book 1:1 button hidden */}
         </div>
         <p className="text-gray-400 text-xs mb-10">₹99 inclusive of GST</p>
       </div>
